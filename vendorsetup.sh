@@ -15,12 +15,6 @@
 #
 
 DEVICE=trelte-common
-FLAG_FILE="device/samsung/$DEVICE/.already_patched"
-
-# Check if the patches were already applied
-if [ -f "$FLAG_FILE" ]; then
-    return 0
-fi
 
 echo "Patches : Fetching Patches Repo"
 git clone https://github.com/universal5433/universal5433_patches -b lineage-18.1 device/samsung/$DEVICE/patches
